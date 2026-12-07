@@ -1,0 +1,8 @@
+# Зависимости голосового ввода (проверено: Windows 11 x64, Python 3.11.3, faster-whisper 1.2.1)
+# Ставится командой:  .venv\Scripts\python.exe -m pip install -r requirements.txt
+faster-whisper==1.2.1
+ctranslate2==4.8.4
+sounddevice==0.5.6
+keyboard==0.13.5
+pyperclip==1.11.0
+numpy>=1.26,<3

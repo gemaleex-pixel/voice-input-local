@@ -1,0 +1,14 @@
+# локальное окружение и рабочие данные — не публикуются
+.venv/
+__pycache__/
+*.pyc
+config.json
+app.log
+app.log.1
+app.log.2
+app.log.3
+cuda/
+*.lnk
+# служебные файлы Windows
+Thumbs.db
+desktop.ini

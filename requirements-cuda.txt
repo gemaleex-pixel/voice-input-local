@@ -1,0 +1,8 @@
+# Дополнение к requirements.txt для GPU (CUDA 12).
+# Ставится командой:  .venv\Scripts\python.exe -m pip install -r requirements-cuda.txt
+# Занимает около 2,5-3 ГБ на диске и нужно только для режима GPU.
+# Без этих пакетов приложение работает на CPU: это рабочий, но более медленный режим.
+-r requirements.txt
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.27.0.42
+nvidia-cuda-nvrtc-cu12==12.9.86

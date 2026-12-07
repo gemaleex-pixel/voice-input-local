@@ -1,0 +1,25 @@
+{
+  "trigger": {
+    "buttons": [],
+    "keys": [
+      "f8"
+    ]
+  },
+  "send_trigger": {
+    "buttons": [],
+    "keys": []
+  },
+  "model": "small",
+  "language": "ru",
+  "input_device": null,
+  "input_device_name": null,
+  "insert_mode": "paste",
+  "ignore_injected": true,
+  "send_key": "enter",
+  "opacity": 1.0,
+  "pos": [
+    80,
+    80
+  ],
+  "autostart": false
+}
